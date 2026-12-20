@@ -54,6 +54,7 @@ data=pd.DataFrame({
 })
 result = predict_model(model, data=data)
 print(result)
+prediction_label = result["prediction_label"].iloc[0]
 if prediction_label == 1:
     print("survived")
 else:

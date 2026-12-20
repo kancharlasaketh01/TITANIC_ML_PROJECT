@@ -9,7 +9,6 @@ Original file is located at
 
 # Commented out IPython magic to ensure Python compatibility.
 #%pip install pycaret-core==3.5.0
-pycaret-core==3.5.0
 import pandas as pd
 from pycaret.classification import*
 import gradio as gr
